@@ -1,0 +1,3 @@
+/home/ls/Documents/TextXdiag2/KG_260201/build/CMakeFiles/my_pro.dir
+/home/ls/Documents/TextXdiag2/KG_260201/build/CMakeFiles/edit_cache.dir
+/home/ls/Documents/TextXdiag2/KG_260201/build/CMakeFiles/rebuild_cache.dir

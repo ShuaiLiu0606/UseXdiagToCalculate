@@ -1,0 +1,220 @@
+ _____     __   ______     [38;2;255;204;205m.-./`)[0m    ____      .-[38;2;100;134;074m_[0m'''-.
+ \   [38;2;175;221;213m_[0m\   /  / |    [38;2;255;167;000m_[0m `''. [38;2;255;204;205m\ .-.')[0m .'  __ `.  '[38;2;100;134;074m_( )_[0m   \
+ [38;2;175;221;213m.-./ )[0m. /  '  | [38;2;255;167;000m_ | ) _[0m  \[38;2;255;204;205m/ `-' \[0m/   '  \  \|[38;2;100;134;074m(_ o _)[0m|  '
+ [38;2;175;221;213m\ '_ .')[0m .'   |[38;2;255;167;000m( ''_'  )[0m | [38;2;255;204;205m`-'`"`[0m|___|  /  |. [38;2;100;134;074m(_,_)[0m/___|
+[38;2;175;221;213m(_ (_) _)[0m '    | [38;2;255;167;000m. (_) `.[0m | .---.    _.-`   ||  |  .-----.
+  [38;2;175;221;213m/    \[0m   \   |[38;2;255;167;000m(_    ._)[0m ' |   | .'   [38;2;245;096;147m_[0m    |'  \  '-   .'
+  [38;2;175;221;213m`-'`-'[0m    \  |  [38;2;255;167;000m(_.\.'[0m /  |   | |  [38;2;245;096;147m_( )_[0m  | \  `-'`   |
+ /  /   \    \ |       .'   |   | \ [38;2;245;096;147m(_ o _)[0m /  \        /
+'--'     '----''-----'`     '---'  '.[38;2;245;096;147m(_,_)[0m.'    `'-...-'
+
+XDiag Version: 0.4.1
+Git hash     : 
+Directory    : /home/ls/Documents/TextXdiag2/xdiag-0.4.1
+Hostname     : ls-virtual-machine
+Compiled by  : ls
+
+Start calculate ...
+
+theta: 0.0000
+Field: 0.0000
+
+Cluster: 3-2-2sites
+
+# of cells/plaquettes:      6
+# of sites:                 12
+# of unique bonds:          18
+Bonds:
+x: (0,1) (2,3) (4,5) (6,7) (8,9) (10,11)
+y: (1,2) (3,4) (5,0) (7,8) (9,10) (11,6)
+z: (1,6) (3,8) (5,10) (7,0) (9,2) (11,4)
+
+b1: { 6.28318531  -3.62759873   0.00000000 }
+b2: { 0.00000000   7.25519746   0.00000000 }
+b3: { 0.00000000   0.00000000   6.28318531 }
+
+FBZ points1: ( 3.14159265   1.81379936)
+FBZ points2: ( 0.00000000   3.62759873)
+FBZ points3: (-3.14159265   1.81379936)
+FBZ points4: (-3.14159265  -1.81379936)
+FBZ points5: ( 0.00000000  -3.62759873)
+FBZ points6: ( 3.14159265  -1.81379936)
+
+SBZ points1: ( 6.28318531   0.00000000)
+SBZ points2: ( 3.14159265   5.44139809)
+SBZ points3: (-3.14159265   5.44139809)
+SBZ points4: (-6.28318531   0.00000000)
+SBZ points5: (-3.14159265  -5.44139809)
+SBZ points6: ( 3.14159265  -5.44139809)
+
+      H = 0.00000000
+  theta = 0.00000000 PI
+    psi = 0.00000000 PI
+   hvec =  (0.00000000, 0.00000000, 0.00000000) xyz
+   hvec =  (0.00000000, 0.00000000, 1.00000000) abc*
+
+==================================== Zero Temperature ====================================
+Creating block ...
+Hdim: 4096
+0.02123 secs
+
+Running Lanczos ...
+7.55285 secs
+
+State   0
+Energy  -2.45007068
+Res     1.269601e-13
+
+State   1
+Energy  -2.34277886
+Res     3.410650e-08
+
+
+Running S_Moments for 1 states ...
+
+The 0 states ...
+Total <Sx>  0.00000000
+Total <Sy>  -0.00000000
+Total <Sz>  -0.00000000
+Computation time: 0.01563 secs
+
+Total S_Moments computation time: 0.01567 secs
+
+
+Running SS_Correlations for 1 states ...
+
+The 0 states ...
+Total <SxSx>: 1.14625978
+Total <SySy>: 1.29263426
+Total <SzSz>: 1.14359764
+Computation time: 1.69205 secs
+
+Total SS_Correlations computation time: 1.69213 secs
+
+
+Running SSS_Chirality for 1 states ...
+
+The 0 state ...
+Computation time for one state: 2.39420 secs
+
+Total SSS_Chirality computation time: 2.39464 secs
+
+
+Running Wp_Corr for 1 states ...
+
+The 0 states ...
+Plaq 0: 0.40871343
+Plaq 1: 0.06976359
+Plaq 2: 0.17445192
+Plaq 3: 0.40871343
+Plaq 4: 0.06976359
+Plaq 5: 0.17445192
+Computation time: 0.05881 secs
+
+Total Wp_Corr computation time: 0.05960 secs
+
+
+Running HalfEE for 1 states ...
+
+The 0 states ...
+Sites 0: EE: 0.69314718
+Sites 1: EE: 1.12435331
+Sites 2: EE: 1.67656124
+Sites 3: EE: 2.16349994
+Sites 4: EE: 2.70804075
+Sites 5: EE: 2.92088129
+Computation time: 0.04624 secs
+
+Total HalfEE computation time: 0.04627 secs
+
+
+Running TEE for 1 states ...
+
+The 0 states ...
+E_A:  1.12435331
+E_B:  1.20922200
+E_C:  1.21312114
+E_AB:  2.16349994
+E_AC:  2.17107982
+E_BC:  2.17539158
+E_ABC:  2.92088129
+TEE: -0.04239360
+Computation time: 0.02600 secs
+
+Total TEE computation time: 0.02604 secs
+
+
+Running DSSF (Lanczos continued fraction) for 1 states ...
+maxIterations: 500
+
+Creating block ...
+Hdim: 4096
+0.02616 secs
+
+The 0 states ...
+En: -2.45007068
+
+Momentum q = (0, 0)
+Momentum point time: 16.15930 secs
+
+Momentum q = (3.14159265, 1.81379936)
+Momentum point time: 18.29643 secs
+
+Momentum q = (6.28318531, 3.62759873)
+Momentum point time: 21.98761 secs
+
+Momentum q = (5.23598776, 1.81379936)
+Momentum point time: 22.28681 secs
+
+Momentum q = (4.1887902, -0)
+Momentum point time: 14.20199 secs
+
+Momentum q = (3.14159265, -1.81379936)
+Momentum point time: 23.04061 secs
+
+Momentum q = (2.0943951, -3.62759873)
+Momentum point time: 18.62508 secs
+
+Momentum q = (1.04719755, -5.44139809)
+Momentum point time: 16.94490 secs
+
+Momentum q = (0, -7.25519746)
+Momentum point time: 27.93115 secs
+
+Momentum q = (3.14159265, -5.44139809)
+Momentum point time: 19.37465 secs
+
+Momentum q = (2.0943951, -3.62759873)
+Momentum point time: 13.93002 secs
+
+Momentum q = (1.04719755, -1.81379936)
+Momentum point time: 15.04469 secs
+
+Momentum q = (0, 0)
+Momentum point time: 18.93596 secs
+
+Momentum q = (2.0943951, 0)
+Momentum point time: 13.54392 secs
+
+Momentum q = (4.1887902, 0)
+Momentum point time: 11.59024 secs
+
+Momentum q = (6.28318531, 0)
+Momentum point time: 21.06678 secs
+
+Momentum q = (5.23598776, -1.81379936)
+Momentum point time: 12.72913 secs
+
+Momentum q = (4.1887902, -3.62759873)
+Momentum point time: 11.10388 secs
+
+Momentum q = (3.14159265, -5.44139809)
+Momentum point time: 12.03095 secs
+
+Computation time: 328.82777 secs
+
+Total DSSF computation time: 328.85489 secs
+
+
+All Computation time: 340.71675 secs
+
